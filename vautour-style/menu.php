@@ -11,7 +11,7 @@ $link_target = 'main';
 	<meta http-equiv="Content-Language" content="en" />
 	<meta name="robots" content="noindex, nofollow" />
 	<link rel="stylesheet" type="text/css" href="stylesheets/interface/menu.css" />
-	<script type="text/javascript" src="js/jquery-3.7.1.min.js"></script>
+	<script type="text/javascript" src="js/jquery-4.1.0.min.js"></script>
 	<script type="text/javascript" src="js/menu.js"></script>
 </head>
 <body>
